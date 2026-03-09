@@ -25,10 +25,18 @@ html, body {
 .ascii {
   font-family: "Courier New", Courier, monospace;
   font-size: clamp(18px, 3vw, 28px);
-  line-height: 1.6;
+  line-height: 1;
   color: #52b788;
   white-space: pre;
-  letter-spacing: 0.05em;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.tagline {
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(14px, 2vw, 20px);
+  color: #52b788;
+  text-align: center;
 }
 
 .domain {
