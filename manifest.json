@@ -24,7 +24,7 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["blocked/blocked.html"],
+      "resources": ["blocked/blocked.html", "blocked/blocked.js", "blocked/blocked.css"],
       "matches": ["<all_urls>"]
     }
   ]

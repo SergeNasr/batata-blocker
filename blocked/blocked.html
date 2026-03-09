@@ -21,13 +21,6 @@
     <p class="sub">Close the tab and get back to work.</p>
   </div>
 
-  <script>
-    const params = new URLSearchParams(location.search);
-    const site = params.get("site");
-    if (site) {
-      const el = document.getElementById("domain");
-      el.textContent = site;
-    }
-  </script>
+  <script src="blocked.js"></script>
 </body>
 </html>
