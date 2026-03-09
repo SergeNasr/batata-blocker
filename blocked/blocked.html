@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blocked — Batata Blocker</title>
+  <link rel="stylesheet" href="blocked.css" />
+</head>
+<body>
+  <div class="center">
+    <pre class="ascii" aria-label="Blocked">
+ ___  _   ___ _____ _____ ___
+| _ )/_\ | _ \_   _|_   _/ _ \
+| _ / _ \|   / | |   | || (_) |
+|___/_/ \_\_|_\ |_|   |_| \___/
+
+  🥔  Nope. It's focus time.  🥔
+    </pre>
+    <p class="domain" id="domain"></p>
+    <p class="sub">This site is on your blocklist.</p>
+    <p class="sub">Close the tab and get back to work.</p>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const site = params.get("site");
+    if (site) {
+      const el = document.getElementById("domain");
+      el.textContent = site;
+    }
+  </script>
+</body>
+</html>

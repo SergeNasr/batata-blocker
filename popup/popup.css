@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f0f11;
+  color: #e8e8e8;
+  width: 320px;
+  min-height: 200px;
+  max-height: 540px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 14px 14px 10px;
+  gap: 10px;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #fff;
+}
+
+/* Toggle */
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle-label input {
+  display: none;
+}
+
+.toggle-track {
+  width: 36px;
+  height: 20px;
+  background: #3a3a3e;
+  border-radius: 10px;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.toggle-thumb {
+  width: 16px;
+  height: 16px;
+  background: #888;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.toggle-label input:checked + .toggle-track {
+  background: #2d6a4f;
+}
+
+.toggle-label input:checked + .toggle-track .toggle-thumb {
+  transform: translateX(16px);
+  background: #52b788;
+}
+
+.toggle-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  min-width: 20px;
+}
+
+.toggle-label input:checked ~ .toggle-text {
+  color: #52b788;
+}
+
+/* Inputs */
+.add-section {
+  display: flex;
+  gap: 6px;
+}
+
+input[type="text"] {
+  background: #1c1c1e;
+  border: 1px solid #2e2e32;
+  border-radius: 7px;
+  color: #e8e8e8;
+  font-size: 13px;
+  padding: 7px 10px;
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+input[type="text"]:focus {
+  border-color: #52b788;
+}
+
+input[type="text"]::placeholder {
+  color: #555;
+}
+
+button#addBtn {
+  background: #52b788;
+  border: none;
+  border-radius: 7px;
+  color: #0f0f11;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 13px;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+button#addBtn:hover {
+  background: #74c69d;
+}
+
+button#addBtn:active {
+  background: #40916c;
+}
+
+.search-section input {
+  font-size: 12px;
+}
+
+/* Site list */
+#siteList {
+  list-style: none;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 300px;
+}
+
+#siteList::-webkit-scrollbar {
+  width: 4px;
+}
+
+#siteList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#siteList::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 2px;
+}
+
+#siteList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1c1c1e;
+  border: 1px solid #2e2e32;
+  border-radius: 7px;
+  padding: 7px 10px;
+  font-size: 13px;
+  gap: 8px;
+}
+
+#siteList li span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  color: #ccc;
+}
+
+#siteList li button {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  padding: 0 2px;
+  transition: color 0.15s;
+  flex-shrink: 0;
+}
+
+#siteList li button:hover {
+  color: #e05252;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #444;
+  font-size: 12px;
+  padding: 8px 0 4px;
+}

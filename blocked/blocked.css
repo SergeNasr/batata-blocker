@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  background: #0f0f11;
+  color: #e8e8e8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.ascii {
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(12px, 2vw, 18px);
+  line-height: 1.4;
+  color: #52b788;
+  white-space: pre;
+  letter-spacing: 0;
+}
+
+.domain {
+  font-size: clamp(18px, 3vw, 28px);
+  font-weight: 700;
+  color: #e05252;
+  letter-spacing: -0.5px;
+}
+
+.sub {
+  font-size: 15px;
+  color: #555;
+}
